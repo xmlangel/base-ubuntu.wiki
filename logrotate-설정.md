@@ -35,3 +35,17 @@
 ````
 logrotate -f 설정파일명
 ````
+
+백업 파일의 이름에 날짜가 들어가도록 하려면 설정파일에 dateext만 추가하면 된다.
+````
+/var/log/test.log {
+    daily
+    compress
+    dateext
+    rotate 5
+    missingok
+    notifempty
+    create 644 root root
+    copytruncate
+}
+````
