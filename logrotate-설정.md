@@ -1,9 +1,10 @@
 우분투 리눅스의 경우 기본설치된 경우가 많다. 없다면 apt-get 으로 설치한다.
 
-   apt-get install logrotate
+    apt-get install logrotate
 
 2.1. logroate 설정 파일
 
+````
 /var/log/test.log {
     daily
     compress
@@ -17,6 +18,7 @@
     /etc/init.d/syslog reload
     endscript
 }
+````
 - rotate 옵션으로 몇 개의 백업 파일을 유지 할지 설정 할 수 있다.
 - 로테이트주기로 daily, weekly, monthly, yearly를 선택할 수 있다.
 - postrotate로 로테이트를 수행 한 후 실행할 스크립트를 설정 할 수 있다. 로테이트를 실행하면 원본파일을 백업 파일로 복사한 후에 삭제한다. 이렇게 되면, 로그를 만드는 애플리케이션은 파일포인터를 잃어버려서 로그를 쌓을 수 없게 된다. 많은 애플리케이션들이 특정 시그널을 받으면 로그파일을 새로 만들도록 해서 이 문제를 해결 하고 있다. 예를 들어 nginx는 USR1 시그널을 받으면 로그파일을 새로 만든다.
