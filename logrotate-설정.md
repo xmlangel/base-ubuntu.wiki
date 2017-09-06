@@ -49,3 +49,8 @@ logrotate -f 설정파일명
     copytruncate
 }
 ````
+
+참고
+- https://brunch.co.kr/@alden/27
+
+- https://www.joinc.co.kr/w/man/12/logrotate
