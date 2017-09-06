@@ -49,6 +49,24 @@ logrotate -f 설정파일명
     copytruncate
 }
 ````
+만약 아래와 같은 오류가 생기면.
+error: skipping "----" because parent directory has insecure permissions (It's world writable or writable by group which is not "root") Set "su" directive in config file to tell logrotate which user/group should be used for rotation.
+생성되는 user 의 권한이 없을 경우 발생하는 케이스로 
+
+su  user user 를 기입해준다.
+````
+/var/log/test.log {
+   su root root
+    daily
+    compress
+    dateext
+    rotate 5
+    missingok
+    notifempty
+    create 644 root root
+    copytruncate
+}
+````
 
 참고
 - https://brunch.co.kr/@alden/27
