@@ -59,3 +59,4 @@ Description:
 
 https://www.linux.co.kr/home2/board/subbs/board.php?bo_table=lecture&wr_id=1845
 https://docs.oracle.com/cd/E24846_01/html/E23088/spmonitor-4.html
+http://elenoa.tistory.com/52
