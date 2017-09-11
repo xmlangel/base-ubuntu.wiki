@@ -1,3 +1,4 @@
+```
 What:		/proc/diskstats
 Date:		February 2008
 Contact:	Jerome Marchand <jmarchan@redhat.com>
@@ -20,3 +21,4 @@ Description:
 		13 - time spent doing I/Os (ms)
 		14 - weighted time spent doing I/Os (ms)
 		For more details refer to Documentation/iostats.txt
+```
