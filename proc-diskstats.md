@@ -1,3 +1,37 @@
+cat 명령어와 awk 명령어를 조합해서 가져오면된다.
+
+가져오려는값 (device name, reds completed successfully , write completed successfully)
+```
+root@agent:/etc/zabbix# cat /proc/diskstats |awk '{print  $3, $4, $8}'
+loop0 0 0
+loop1 0 0
+loop2 0 0
+loop3 0 0
+loop4 0 0
+loop5 0 0
+loop6 0 0
+loop7 0 0
+nbd0 0 0
+nbd1 0 0
+nbd2 0 0
+nbd3 0 0
+nbd4 0 0
+nbd5 0 0
+nbd6 0 0
+nbd7 0 0
+nbd8 0 0
+nbd9 0 0
+nbd10 0 0
+nbd11 0 0
+nbd12 0 0
+nbd13 0 0
+nbd14 0 0
+nbd15 0 0
+sda 2783826 759038
+sda1 2783818 724457
+```
+각 필드의 값들은 아래와 같다.
+
 ```
 What:		/proc/diskstats
 Date:		February 2008
