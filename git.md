@@ -1,0 +1,1 @@
+git archive --remote=git 주소 | tar xvf - -C 디랙토리
