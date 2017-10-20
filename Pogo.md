@@ -39,5 +39,6 @@ fdisk 로 USB 파티션생성및 포멧
 ````
 cd /tmp
 wget http://sg.mirror.archlinuxarm.org/os/pogoplug/mke2fs
-
+chmod +x mke2fs
+./mke2fs /dev/sda1
 ```
