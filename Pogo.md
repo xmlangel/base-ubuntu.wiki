@@ -34,3 +34,10 @@ Hardware	: Feroceon-KW
 Revision	: 0000
 Serial		: 0000000000000000
 ````
+fdisk 로 USB 파티션생성및 포멧
+
+````
+cd /tmp
+wget http://sg.mirror.archlinuxarm.org/os/pogoplug/mke2fs
+
+```
