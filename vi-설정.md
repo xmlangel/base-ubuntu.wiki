@@ -18,7 +18,12 @@ set encoding=euc-kr
 ````
 형식으로 vi 에서 해주면 encoding 이 바뀜.
 
-
+```
+" Syntax Highlighting
+if has(“syntax”)
+    syntax on
+endif
+```
 
 ````
 echo  "highlight Comment term=bold cterm=bold ctermfg=4">>~/.vimrc
